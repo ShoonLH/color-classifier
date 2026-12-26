@@ -1,0 +1,1 @@
+For optional training, place authorized images in data/train/ followed by twelve class folders: black, blue, brown, green, grey, orange, pink, purple, red, silver, white, yellow. No original image dataset is included.
